@@ -19,82 +19,82 @@
 @layer components {
   /* hero container */
   .image1{
-    @apply absolute top-0 size-[120px] -left-4
+    @apply absolute xl:top-0 md:top-5 md:size-[50px] xl:size-[120px] lg:-left-4 md:-left-1
   }
   .image3{
-    @apply absolute bottom-0 size-[120px] -left-7
+    @apply absolute xl:bottom-0 md:-bottom-8 xl:size-[120px] md:size-[60px] xl:-left-7 md:-left-1
   }
   .image2{
-    @apply absolute bottom-30 size-[150px] -right-6
+    @apply absolute xl:bottom-30 md:bottom-0 xl:size-[120px] md:size-[50px] xl:-right-3 md:-right-1
   }
   .image4{
-    @apply absolute top-20 right-25 size-[150px]
+    @apply absolute xl:top-20 md:top-10 xl:right-25 md:right-15 xl:size-[150px] md:size-[70px]
   }
   .image5{
-    @apply absolute -top-15 -right-3 size-[300px]
+    @apply absolute -top-15  xl:right-8 md:right-0 xl:size-[300px] md:size-[180px]
   }
   .image6{
-    @apply absolute -bottom-25 left-100 size-90
+    @apply absolute -bottom-25 xl:left-100 md:left-40 xl:size-70 md:size-50
   }
   .image7{
-    @apply absolute top-8 left-85 size-12
+    @apply absolute xl:top-8 md:-top-6 xl:left-65 md:left-30 xl:size-10 md:size-6
   }
   .image8{
-    @apply absolute top-5 right-50 size-12
+    @apply absolute xl:top-3 md:-top-3 xl:right-60 md:right-30 xl:size-12 md:size-7
   }
   .image9{
-    @apply absolute top-20 right-130 size-10
+    @apply absolute xl:top-25 md:top-12 xl:right-140 md:right-60 xl:size-10 md:size-6
   }
   .image10{
-    @apply absolute left-10 top-40 size-10
+    @apply absolute xl:left-10 md:left-7 xl:top-40 md:top-20 xl:size-10 md:size-6
   }
   .image11{
-    @apply absolute top-13 right-4 size-7
+    @apply absolute xl:top-11 md:top-3 xl:right-9 md:right-5 xl:size-7 md:size-4
   }
   
   .freshHoney{
-    @apply font-bold text-[18px] tracking-[5px]
+    @apply font-bold xl:text-[16px] md:text-[12px] xl:tracking-[5px] md:tracking-[3px]
   }
   .honeyBee{
-    @apply font-bold text-7xl
+    @apply font-bold xl:text-6xl md:text-4xl
   }
   /* Mission container */
   
   
   .nextBtn{
-    @apply absolute top-1/2 left-1/2 bg-white rounded-full size-12 flex items-center justify-center
+    @apply absolute xl:top-1/2 md:top-23 xl:left-50 md:left-40 bg-white rounded-full size-12 flex items-center justify-center
   }
   .title{
-    @apply uppercase font-bold text-[38px] leading-none
+    @apply uppercase font-bold lg:text-[38px] md:text-[28px] leading-none
   }
   .news{
-    @apply uppercase font-bold text-[38px] leading-9 mb-8
+    @apply uppercase font-bold lg:text-[38px] md:text-[28px] leading-9 lg:mb-6 md:mb-2
   }
     
     .date{
-      @apply text-[12px] uppercase text-date font-bold
+      @apply lg:text-[12px] md:text-[8px] uppercase text-date font-bold
     }
     .newsTitle{
-      @apply font-bold text-[20px] mt-2 uppercase
+      @apply font-bold lg:text-[20px] md:text-[16px] lg:mt-2 uppercase
     }
     .desc{
-      @apply text-primary text-[15px] mt-3 leading-6
+      @apply text-primary lg:text-[15px] md:text-[10px] lg:mt-3 leading-6
     }
     .showBtn{
-      @apply mt-8 uppercase text-[13px] font-bold tracking-wider hover:text-date
+      @apply lg:mt-8 uppercase lg:text-[13px] md:text-[10px] font-bold tracking-wider hover:text-date
     }
-    .sign{
-      @apply absolute -right-20 top-30 size-13
+    .bee{
+      @apply absolute -right-17 top-20 size-10
     }
     /* product container */
     .product-title{
-      @apply font-bold text-[48px] text-title text-center leading-12 uppercase
+      @apply font-bold xl:text-[42px] md:text-[28px] text-title text-center xl:leading-12 md:leading-7 uppercase
     }
     .product-desc{
-      @apply text-[18px] text-secondary w-[600px] h-[54px] text-center
+      @apply xl:text-[18px] md:text-[16px] text-secondary w-[600px] h-[54px] text-center
     }
     .honey-container{
-      @apply grid grid-cols-3 gap-30
+      @apply grid grid-cols-3 xl:gap-30 md:gap-10
     }
     .honey-card{
       @apply space-y-6 flex flex-col items-center
@@ -103,16 +103,16 @@
       @apply flex flex-col items-center
     }
     .honey-title{
-      @apply font-bold text-[26px] leading-8 text-title
+      @apply font-bold xl:text-[26px] md:text-[16px] xl:leading-8 md:leading-5 text-title
     }
     .price{
-      @apply text-date font-bold
+      @apply text-date font-bold xl:text-[16px] md:text-[12px]
     }
     .honey-desc{
-      @apply text-primary text-[15px] text-center w-full
+      @apply text-primary xl:text-[15px] md:text-[12px] text-center w-full
     }
     .cart-btn{
-      @apply uppercase font-bold text-[12px] text-title flex gap-3 items-center
+      @apply uppercase font-bold xl:text-[12px] md:text-[8px] text-title flex xl:gap-3 md:gap-2 items-center
     }
   }
 

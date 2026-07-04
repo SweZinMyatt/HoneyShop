@@ -3,9 +3,9 @@ import { ButtonDefault } from './button'
 
 function ProductContainer() {
   return (
-    <section className="w-full flex items-center ">
+    <section className="w-full flex items-center lg:mb-30 md:mb-10">
         
-      <div className="flex flex-col items-center space-y-3 max-w-6xl mx-auto">
+      <div className="flex md:px-15 flex-col items-center space-y-3 max-w-6xl mx-auto">
         <h1 className="product-title">
           Our
           <br /> product
@@ -30,12 +30,12 @@ function ProductContainer() {
             </div>
 
             <button className="cart-btn">
-              <img src={Images.vector} alt="cart" className="size-4"></img>Add
+              <img src={Images.vector} alt="cart" className="xl:size-4 md:size-3"></img>Add
               to Cart
             </button>
           </div>
           <div className="honey-card relative">
-            <ButtonDefault label='New' className='hover:text-date bg-date absolute top-5 right-10 w-10 h-5'></ButtonDefault>
+            <ButtonDefault label='New' className='xl:text-[14px] md:text-[10px] hover:text-date bg-date absolute top-5 right-10 xl:w-10 md:w-5 xl:h-5 md:h-3'></ButtonDefault>
             <div className="honey-img">
               <img src={Images.jarrah} alt="Jarrah honey"></img>
               <h1 className="honey-title">
@@ -49,7 +49,7 @@ function ProductContainer() {
               </p>
             </div>
             <button className="cart-btn">
-              <img src={Images.vector} alt="cart" className="size-4"></img>Add
+              <img src={Images.vector} alt="cart" className="xl:size-4 md:size-3"></img>Add
               to Cart
             </button>
           </div>
@@ -67,7 +67,7 @@ function ProductContainer() {
               </p>
             </div>
             <button className="cart-btn">
-              <img src={Images.vector} alt="cart" className="size-4"></img>Add
+              <img src={Images.vector} alt="cart" className="xl:size-4 md:size-3"></img>Add
               to Cart
             </button>
           </div>

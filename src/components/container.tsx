@@ -4,13 +4,13 @@ import { ChevronRight } from 'lucide-react'
 function Container() {
   return (
 
-      <section className="max-w-6xl mx-auto flex  items-start gap-10">
+      <section className="max-w-6xl mx-auto md:px-15 flex  items-start lg:gap-30 md:gap-10 md:mb-10">
         <div className="flex-1">
           <div className="relative">
             <img
               src={Images.mission}
               alt="mission"
-              className="w-full h-[430px] object-cover"
+              className="lg:w-[650px] md:w-[550px]"
             />
 
             <button className="nextBtn">
@@ -25,7 +25,7 @@ function Container() {
               Mission
             </h1>
             <div>
-              <div className="mt-6 space-y-4 text-[16px] text-primary leading-7">
+              <div className="mt-6 space-y-4 lg:text-[16px] md:text-[12px] text-primary leading-7">
                 <p>
                   The bees live as they naturally would and their benefits reach
                   more people. Our goal is to raise {''}
@@ -43,13 +43,13 @@ function Container() {
             </div>
           </div>
         </div>
-        <div className="w-[30%] bg-white p-8">
+        <div className="w-[40%] bg-white lg:p-6 md:p-2 relative">
           <h2 className="news">
             New
             <br />s
           </h2>
 
-          <div className="space-y-8">
+          <div className="lg:space-y-6 md:space-y-4">
             <div>
               <span className="date">May 14, 2020</span>
 
@@ -89,10 +89,10 @@ function Container() {
               </p>
             </div>
           </div>
-
+          <img src={Images.image12} alt="image12" className="bee"></img>
           <button className="showBtn">Show More News</button>
         </div>
-        <img src={Images.image12} alt="image12" className="sign"></img>
+        
       </section>
   
   )

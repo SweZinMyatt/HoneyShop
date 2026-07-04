@@ -5,9 +5,9 @@ import { ButtonDefault } from './button'
 
 function Header() {
   return (
-    <div className="flex justify-between items-center max-w-6xl mx-auto">
-      <img src={Images.Logo} alt="Shop-Logo"></img>
-      <ul className='flex gap-4 uppercase'>
+    <nav className="flex justify-between items-center md:px-15 max-w-6xl mx-auto">
+      <img src={Images.Logo} alt="Shop-Logo" className='md:w-30 lg:w-45'></img>
+      <ul className='flex gap-4 uppercase lg:text-[16px] md:text-[12px]'>
         {navLinks.map((link) => (
           <li key={link.title}>
             <Link to={link.href}>{link.title}</Link>
@@ -15,10 +15,10 @@ function Header() {
         ))}
       </ul>
       <div className='flex items-center'>
-        <img src={Images.Cart} alt="cart"></img>
-        <ButtonDefault label="contact" className=' uppercase rounded-non bg-honey' />
+        <img src={Images.Cart} alt="cart" className='lg:size-30 md:size-20'></img>
+        <ButtonDefault label="contact" className='uppercase lg:text-[14px] md:text-[10px] md:w-[70px] hover:text-honey rounded-non bg-honey' />
       </div>
-    </div>
+    </nav>
   )
 }
 

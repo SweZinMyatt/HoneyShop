@@ -48,7 +48,7 @@ function SubscribeContainer() {
             Learn more about some of the products we take special pride in.
           </p>
         </div>
-        <div className="grid lg:grid-cols-2 md:grid-cols-1 lg:gap-10 md:gap-5">
+        <div className="grid lg:grid-cols-2 md:grid-cols-1 lg:gap-10 gap-5 md:gap-5">
           <div className="flex md:flex-row flex-col md:gap-5 gap-2 items-center bg-[#FCFAF9] p-5">
             <img src={Images.forest} alt="forest" className='lg:w-[156px] md:w-[120px] w-[100px] lg:h-[162px] md:h-[130px] h-[90px]'></img>
             <div className="lg:space-y-5 md:space-y-3 space-y-1">

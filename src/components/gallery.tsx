@@ -4,7 +4,7 @@ function Gallery() {
   return (
     <section className='w-full  flex flex-col items-cente'>  
         <div className='flex md:flex-row flex-col max-w-6xl mx-auto md:gap-20 gap-5 md:px-15 px-10 relative'>
-            <p className='absolute lg:-top-5 md:top-2 -top-2 lg:left-60 md:left-55 right-30 lg:size-15 md:size-12 size-8 rounded-full bg-honey text-white flex items-center justify-center font-bold'><img src={Images.nine} alt="nine" className='lg:w-[45px] md:w-[25px] w-[15px] lg:h-[36px] md:h-[20px] h-[10px]'></img></p>
+            <p className='absolute lg:-top-5 md:top-2 -top-2 lg:left-60 md:left-55 right-29 lg:size-15 md:size-12 size-8 rounded-full bg-honey text-white flex items-center justify-center font-bold'><img src={Images.nine} alt="nine" className='lg:w-[45px] md:w-[25px] w-[15px] lg:h-[36px] md:h-[20px] h-[10px]'></img></p>
             <img src={Images.julia} alt='Julia' className='lg:w-[300px] md:w-[200px] w-[350px] md:h-[252px] h-[200px]'></img>
             <div className='md:py-10 py-2'>
                 <p className='italic lg:text-[24px] md:text-[18px] text-[16px] text-primary'>"Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi."</p>

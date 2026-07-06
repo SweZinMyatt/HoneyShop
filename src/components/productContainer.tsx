@@ -35,7 +35,7 @@ function ProductContainer() {
             </button>
           </div>
           <div className="honey-card relative">
-            <ButtonDefault label='New' className='lg:text-[14px] md:text-[10px] text-[8px] hover:text-date bg-date absolute md:top-5 md:right-10 right-20 lg:w-10 md:w-5 w-4 lg:h-5 md:h-3'></ButtonDefault>
+            <p  className='lg:text-[14px] md:text-[10px] text-[8px] bg-date absolute md:top-5 md:right-10 right-20 lg:w-10 md:w-7 w-5 lg:h-5 md:h-4 text-center text-white'>New</p>
             <div className="honey-img">
               <img src={Images.jarrah} alt="Jarrah honey" className='size-[150px] md:size-[189px] lg:size-[274px]'></img>
               <h1 className="honey-title">

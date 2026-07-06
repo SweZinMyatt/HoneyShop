@@ -38,7 +38,7 @@ function SubscribeContainer() {
           </div>
         </div>
       </div>
-      <div className="flex flex-col items-center max-w-6xl mx-auto md:px-15 px-10 space-y-10 lg:mb-20 md:mb-10">
+      <div className="flex flex-col items-center max-w-6xl mx-auto md:px-15 px-10 space-y-10 lg:mb-20 md:mb-10 mb-5">
         <div className="flex flex-col items-center space-y-3">
           <h1 className="font-bold lg:text-[42px] md:text-[28px] text-title text-center uppercase lg:leading-12 md:leading-7 leading-5">
             Types of

@@ -49,7 +49,7 @@ function ProductContainer() {
               </p>
             </div>
             <button className="cart-btn">
-              <img src={Images.vector} alt="cart" className="xl:size-4 md:size-3"></img>Add
+              <img src={Images.vector} alt="cart" className="xl:size-4 md:size-3 size-2"></img>Add
               to Cart
             </button>
           </div>
@@ -67,7 +67,7 @@ function ProductContainer() {
               </p>
             </div>
             <button className="cart-btn">
-              <img src={Images.vector} alt="cart" className="xl:size-4 md:size-3"></img>Add
+              <img src={Images.vector} alt="cart" className="xl:size-4 md:size-3 size-2"></img>Add
               to Cart
             </button>
           </div>

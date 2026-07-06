@@ -84,7 +84,7 @@
       @apply lg:mt-4 uppercase lg:text-[13px] md:text-[10px] text-[8px] font-bold tracking-wider hover:text-date
     }
     .bee{
-      @apply absolute md:-right-12 md:top-20 md:size-10 -right-9 top-20 size-6
+      @apply absolute md:-right-16 md:top-20 md:size-10 -right-10 top-20 size-6
     }
     /* product container */
     .product-title{

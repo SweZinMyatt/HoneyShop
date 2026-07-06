@@ -4,13 +4,13 @@ import { ChevronRight } from 'lucide-react'
 function Container() {
   return (
 
-      <section className="max-w-6xl mx-auto md:px-15 flex  items-start lg:gap-30 md:gap-10 md:mb-10">
+      <section className="max-w-6xl mx-auto md:px-15 px-10 flex md:flex-row flex-col  items-start lg:gap-30 md:gap-10 md:mb-10 mb-5 xl:mt-0 md:mt-5 mt-10">
         <div className="flex-1">
           <div className="relative">
             <img
               src={Images.mission}
               alt="mission"
-              className="lg:w-[650px] md:w-[550px]"
+              className="lg:w-[650px] md:w-[550px] w-[400px]"
             />
 
             <button className="nextBtn">
@@ -25,7 +25,7 @@ function Container() {
               Mission
             </h1>
             <div>
-              <div className="mt-6 space-y-4 lg:text-[16px] md:text-[12px] text-primary leading-7">
+              <div className="mt-6 space-y-4 lg:text-[16px] md:text-[12px] text-[10px] text-primary md:leading-7 leading-4">
                 <p>
                   The bees live as they naturally would and their benefits reach
                   more people. Our goal is to raise {''}
@@ -39,17 +39,17 @@ function Container() {
                   at large about the huge importance of bees.
                 </p>
               </div>
-              <img src={Images.sign} alt="sign" className="size-25"></img>
+              <img src={Images.sign} alt="sign" className="md:size-25 size-15"></img>
             </div>
           </div>
         </div>
-        <div className="w-[40%] bg-white lg:p-6 md:p-2 relative">
+        <div className="md:w-[40%] bg-white lg:p-6 md:p-2 p-4 relative">
           <h2 className="news">
             New
-            <br />s
+            <br className='hidden md:block'/>s
           </h2>
 
-          <div className="lg:space-y-6 md:space-y-4">
+          <div className="lg:space-y-6 md:space-y-4 space-y-3">
             <div>
               <span className="date">May 14, 2020</span>
 

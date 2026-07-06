@@ -7,5 +7,5 @@ type buttonProps={
     
 }
 export function ButtonDefault({label,className,children}:buttonProps) {
-  return <Button className={`text-white lg:w-[100px] md:w-[80px] lg:h-[50px] md:h-[25px] ${className}`}>{children}{label}</Button>
+  return <Button className={`text-white lg:w-[100px] md:w-[80px] w-[80px] lg:h-[50px] md:h-[25px] h-[20px] ${className}`}>{children}{label}</Button>
 }

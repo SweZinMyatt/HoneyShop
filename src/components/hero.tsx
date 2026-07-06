@@ -16,30 +16,30 @@ function Hero() {
         <img src={Images.image9} alt="bee" className='image9'></img>
         <img src={Images.image10} alt="bee" className='image10'></img> 
         <img src={Images.image11} alt="bee" className='image11'></img> 
-      <div className="flex justify-between items-center gap-30 md:px-15 max-w-6xl mx-auto">
-        <div className="space-y-3 w-[50%]">
+      <div className="flex md:flex-row flex-col justify-between items-center md:gap-30 gap-5 md:px-15 px-10 max-w-6xl mx-auto">
+        <div className="space-y-3 md:w-[50%]">
           <p className="freshHoney">
             FRESH & SWEET AS HONEY.
           </p>
           <h1 className="honeyBee">
             HONEY<br></br>BEE
           </h1>
-          <p className="lg:text-[16px] md:text-[12px]">
+          <p className="lg:text-[16px] md:text-[12px] text-[10px]">
             Lorem ipsum dolor sit amet, sint nostrum mea ut, vel semper vidisse
             eu usu temporibus disputationi voluptatibus in ei est possit
             salutandi abhorrea acusa
           </p>
-          <ButtonDefault label="view more" className="hover:text-hero lg:text-[14px] md:text-[10px] uppercase bg-hero rounded-none"/>
+          <ButtonDefault label="view more" className="hover:text-hero lg:text-[14px] md:text-[10px] text-[8px] uppercase bg-hero rounded-none"/>
         </div>
-        <div className='w-[50%]'>
+        <div className='md:w-[50%]'>
           <img
             src={Images.Hero}
             alt="hero-image"
-            className="lg:w-[400px] md:w-[300px]  lg:h-[500px] md:h-[200px]"
+            className="lg:w-[400px] md:w-[300px] w-[200px]  lg:h-[500px] md:h-[200px] h-[150px]"
           ></img>
         </div>
       </div>
-      <ButtonDefault label='Chat' className='hover:text-[#EE2852] lg:text-[14px] md:text-[10px] bg-[#EE2852] rounded-3xl absolute -bottom-5 right-7 px-2 w-23 h-10'><MessageCircle/></ButtonDefault>
+      <ButtonDefault label='Chat' className='hover:text-[#EE2852] lg:text-[14px] md:text-[10px] text-[7px] bg-[#EE2852] rounded-3xl absolute -bottom-5 right-7 md:px-2 px-1 lg:w-23 w-15 lg:h-10 h-6'><MessageCircle/></ButtonDefault>
     </section>
   )
 }

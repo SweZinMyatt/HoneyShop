@@ -7,8 +7,8 @@ function Hero() {
     <section className='w-full relative lg:mb-10 md:my-10'>
         <img src={Images.image1} alt="leave" className="image1"></img>
         <img src={Images.image3} alt="flower" className='image3'></img>
-        <img src={Images.image2} alt="honey-pure" className='image2'></img>
-        <img src={Images.image4} alt="right-flower" className='image4'></img>
+        <img src={Images.image2} alt="right-flower" className='image2'></img>
+        <img src={Images.image4} alt="honey-pure" className='image4'></img>
         <img src={Images.image5} alt="top-dashline" className='image5'></img>
         <img src={Images.image6} alt="left-dashline" className='image6'></img>
         <img src={Images.image7} alt="bee" className='image7'></img>

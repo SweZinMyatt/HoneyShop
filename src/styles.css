@@ -28,7 +28,7 @@
     @apply absolute lg:bottom-30 md:bottom-0 bottom-3 lg:size-[110px] md:size-[50px] size-[80px] lg:-right-3 md:-right-1 -right-2
   }
   .image4{
-    @apply absolute lg:top-20 md:top-10 top-55 xl:right-30 lg:right-15 md:right-15 right-30 lg:size-[120px] md:size-[70px] size-[50px]
+    @apply absolute lg:top-20 md:top-10 top-55 xl:right-30 lg:right-15 md:right-15 right-25 lg:size-[120px] md:size-[70px] size-[50px]
   }
   .image5{
     @apply absolute lg:-top-18 md:-top-15 top-25 lg:-right-1 md:right-0 right-1 xl:size-[320px] lg:size-[290px] md:size-[180px] size-[175px]

@@ -34,7 +34,7 @@
     @apply absolute lg:-top-18 md:-top-15 top-25 lg:-right-1 md:right-0 right-1 xl:size-[320px] lg:size-[290px] md:size-[180px] size-[175px]
   }
   .image6{
-    @apply absolute md:-bottom-20 -bottom-5 lg:left-90 md:left-40 left-10 xl:size-70 md:size-50 size-30
+    @apply absolute md:-bottom-20 -bottom-15 lg:left-90 md:left-40 left-6 xl:size-70 md:size-50 size-30
   }
   .image7{
     @apply absolute xl:top-8 lg:top-9 md:-top-6 -top-5 xl:left-65 md:left-30 left-20 xl:size-10 md:size-6 size-5

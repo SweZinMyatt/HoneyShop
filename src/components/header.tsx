@@ -5,7 +5,7 @@ import { ButtonDefault } from './button'
 
 function Header() {
   return (
-    <nav className="flex flex-col md:flex-row justify-between space-y-3 items-center  px-20 md:px-15 md:py-0 py-5 max-w-6xl mx-auto">
+    <nav className="flex flex-col md:flex-row justify-between space-y-2 items-center  px-20 md:px-15 md:py-0 py-5 max-w-6xl mx-auto">
       <img src={Images.Logo} alt="Shop-Logo" className='w-20 md:w-30 lg:w-45'></img>
       <ul className='flex gap-4 uppercase lg:text-[16px] md:text-[12px] text-[8px]'>
         {navLinks.map((link) => (
